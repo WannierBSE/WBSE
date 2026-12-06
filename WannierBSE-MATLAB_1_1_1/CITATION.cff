@@ -41,6 +41,31 @@ preferred-citation:
 references:
   - type: article
     title: >
+      Essential role of momentum-forbidden dark excitons in the energy transfer
+      responses of monolayer transition-metal dichalcogenides
+    authors:
+      - family-names: Lin
+        given-names: Jhen-Dong
+      - family-names: Lo
+        given-names: Ping-Yuan
+      - family-names: Peng
+        given-names: Guan-Hao
+      - family-names: Li
+        given-names: Wei-Hua
+      - family-names: Huang
+        given-names: Shiang-Yu
+      - family-names: Chen
+        given-names: Guang-Yin
+      - family-names: Cheng
+        given-names: Shun-Jen
+    journal: npj 2D Materials and Applications
+    volume: 7
+    number: 51
+    year: 2023
+    doi: 10.1038/s41699-023-00414-z
+
+  - type: article
+    title: >
       The Key Role of Non-Local Screening in the Environment-Insensitive Exciton
       Fine Structures of Transition-Metal Dichalcogenide Monolayers
     authors:
