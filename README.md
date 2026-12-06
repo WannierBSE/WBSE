@@ -1,10 +1,8 @@
 <div align="center">
-  <img src="pics/logo_light.svg#gh-light-mode-only" alt="WannierBSE Logo" width="700" height="auto">
-  <img src="pics/logo_dark.svg#gh-dark-mode-only" alt="WannierBSE Logo" width="700" height="auto">
+  <img src="pics/WBSE_light.svg#gh-light-mode-only" alt="WBSE Logo" width="400" height="auto">
+  <img src="pics/WBSE_Dark.svg#gh-dark-mode-only" alt="WBSE Logo" width="400" height="auto">
 
-# WannierBSE v1.1.1
-
-<em>A Multiscale Exciton Simulation Package</em>
+<em>WannierBSE <strong>v1.1.1</strong> — A Multiscale Exciton Simulation Package</em>
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![MATLAB](https://img.shields.io/badge/MATLAB-Supported-blue.svg)](https://www.mathworks.com/products/MATlab.html)
@@ -18,7 +16,7 @@
 
 ## Overview
 
-WannierBSE is a high-performance computational software package for solving the Bethe–Salpeter equation (BSE) within the Wannier tight-binding (WTB) framework, specifically designed for two-dimensional (2D) materials. It is available in both **MATLAB and Python** for investigating excitonic and optical properties.
+**WBSE (WannierBSE)** is a high-performance computational software package for solving the Bethe–Salpeter equation (BSE) within the Wannier tight-binding (WTB) framework, specifically designed for two-dimensional (2D) materials. It is available in both **MATLAB and Python** for investigating excitonic and optical properties.
 
 WannierBSE provides a multiscale framework that bridges microscopic electronic-structure information obtained from first-principles calculations with macroscopic dielectric screening models. This approach enables the simulation of excitonic properties in different dielectric environments, including free-standing, substrate-supported, and encapsulated 2D materials.
 
@@ -68,14 +66,18 @@ For detailed information on the theoretical framework, input-file formats, simul
 
 To support the continued development of WannierBSE, please cite the following references:
 
-> **Primary Reference:**
-> Peng, G.-H. et al. "Distinctive Signatures of the Spin- and Momentum-Forbidden Dark Exciton States in the Photoluminescence of Strained WSe2 Monolayers under Thermalization", 
-> *Nano Lett.* 19, 4, 2299–2312 (2019). 
+> **Primary Reference:**  
+> Peng, G.-H. et al. "Distinctive Signatures of the Spin- and Momentum-Forbidden Dark Exciton States in the Photoluminescence of Strained WSe2 Monolayers under Thermalization",  
+> *Nano Lett.* 19, 4, 2299–2312 (2019).  
 > [https://doi.org/10.1021/acs.nanolett.8b04786](https://doi.org/10.1021/acs.nanolett.8b04786)
 
-> **Non-local Dielectric Function:**
-> Li, W.-H. et al. "The Key Role of Non-Local Screening in the Environment-Insensitive Exciton Fine Structures of Transition-Metal Dichalcogenide Monolayers", 
-> *Nanomaterials* 13, 11, 1739 (2023). 
+> **Non-local Dielectric Function:**  
+> Lin, J.-D. et al. "Essential role of momentum-forbidden dark excitons in the energy transfer responses of monolayer transition-metal dichalcogenides",  
+> *npj 2D Mater. Appl.* 7, 51 (2023).  
+> [https://doi.org/10.1038/s41699-023-00414-z](https://doi.org/10.1038/s41699-023-00414-z)
+>
+> Li, W.-H. et al. "The Key Role of Non-Local Screening in the Environment-Insensitive Exciton Fine Structures of Transition-Metal Dichalcogenide Monolayers",  
+> *Nanomaterials* 13, 11, 1739 (2023).  
 > [https://doi.org/10.3390/nano13111739](https://doi.org/10.3390/nano13111739)
 
 ## Credits
@@ -92,10 +94,10 @@ We gratefully acknowledge the support from the following organizations:
 <div align="center">
   <img src="pics/NSTC-Light.webp#gh-light-mode-only" height="40" align="left">
   <img src="pics/NSTC-Dark.webp#gh-dark-mode-only" height="40" align="left">
-  
+
   <img src="pics/TRIAD%20LIGHT%20INNOVATION-Light.webp#gh-light-mode-only" height="45" align="right">
   <img src="pics/TRIAD%20LIGHT%20INNOVATION-Dark.webp#gh-dark-mode-only" height="45" align="right">
-  
+
   <img src="pics/NCHC-Light.webp#gh-light-mode-only" height="40">
   <img src="pics/NCHC-Dark.webp#gh-dark-mode-only" height="40">
 </div>
