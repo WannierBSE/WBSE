@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="../pics/logo_light.svg#gh-light-mode-only" alt="WannierBSE Logo" width="700" height="auto">
-  <img src="../pics/logo_dark.svg#gh-dark-mode-only" alt="WannierBSE Logo" width="700" height="auto">
+  <img src="../pics/WBSE_light.svg#gh-light-mode-only" alt="WBSE Logo" width="400" height="auto">
+  <img src="../pics/WBSE_Dark.svg#gh-dark-mode-only" alt="WBSE Logo" width="400" height="auto">
 
-# WannierBSE-MATLAB v1.1.1
+<em>WannierBSE-MATLAB <strong>v1.1.1</strong></em>
 
 [Home](../README.md)
 
@@ -15,7 +15,7 @@
 
 ---
 
-**WannierBSE** is a high-performance computational suite for solving the **Bethe–Salpeter Equation (BSE)** within a Wannier tight-binding framework. Specifically optimized  for two-dimensional materials, it combines first-principles electronic-structure accuracy with the efficiency of Wannier-based interpolation.
+**WBSE (WannierBSE)** is a high-performance computational suite for solving the **Bethe–Salpeter Equation (BSE)** within a Wannier tight-binding framework. Specifically optimized  for two-dimensional materials, it combines first-principles electronic-structure accuracy with the efficiency of Wannier-based interpolation.
 
 The general workflow begins with a density functional theory (DFT) calculation performed using Quantum ESPRESSO, VASP, or another first-principles code compatible with Wannier90. The DFT results are then processed with Wannier90 to construct a localized Wannier representation of the electronic structure. **WannierBSE** uses the generated Wannier Hamiltonian and related matrix elements to construct and solve the BSE.
 
@@ -74,14 +74,18 @@ Each example includes:
 
 To support the continued development of WannierBSE, please cite the following references:
 
-> **Primary Reference:**
-> Peng, G.-H. et al. "Distinctive Signatures of the Spin- and Momentum-Forbidden Dark Exciton States in the Photoluminescence of Strained WSe2 Monolayers under Thermalization", 
-> *Nano Lett.* 19, 4, 2299–2312 (2019). 
+> **Primary Reference:**  
+> Peng, G.-H. et al. "Distinctive Signatures of the Spin- and Momentum-Forbidden Dark Exciton States in the Photoluminescence of Strained WSe2 Monolayers under Thermalization",  
+> *Nano Lett.* 19, 4, 2299–2312 (2019).  
 > [https://doi.org/10.1021/acs.nanolett.8b04786](https://doi.org/10.1021/acs.nanolett.8b04786)
 
-> **Non-local Dielectric Function:**
-> Li, W.-H. et al. "The Key Role of Non-Local Screening in the Environment-Insensitive Exciton Fine Structures of Transition-Metal Dichalcogenide Monolayers", 
-> *Nanomaterials* 13, 11, 1739 (2023). 
+> **Non-local Dielectric Function:**  
+> Lin, J.-D. et al. "Essential role of momentum-forbidden dark excitons in the energy transfer responses of monolayer transition-metal dichalcogenides",  
+> *npj 2D Mater. Appl.* 7, 51 (2023).  
+> [https://doi.org/10.1038/s41699-023-00414-z](https://doi.org/10.1038/s41699-023-00414-z)
+>
+> Li, W.-H. et al. "The Key Role of Non-Local Screening in the Environment-Insensitive Exciton Fine Structures of Transition-Metal Dichalcogenide Monolayers",  
+> *Nanomaterials* 13, 11, 1739 (2023).  
 > [https://doi.org/10.3390/nano13111739](https://doi.org/10.3390/nano13111739)
 
 ## Credits
@@ -98,10 +102,10 @@ We gratefully acknowledge the support from the following organizations:
 <div align="center">
   <img src="../pics/NSTC-Light.webp#gh-light-mode-only" height="40" align="left">
   <img src="../pics/NSTC-Dark.webp#gh-dark-mode-only" height="40" align="left">
-  
+
   <img src="../pics/TRIAD%20LIGHT%20INNOVATION-Light.webp#gh-light-mode-only" height="45" align="right">
   <img src="../pics/TRIAD%20LIGHT%20INNOVATION-Dark.webp#gh-dark-mode-only" height="45" align="right">
-  
+
   <img src="../pics/NCHC-Light.webp#gh-light-mode-only" height="40">
   <img src="../pics/NCHC-Dark.webp#gh-dark-mode-only" height="40">
 </div>
