@@ -15,6 +15,12 @@ Non-local Dielectric Function
 
 If you utilize the semiclassical Poisson solver to calculate the non-local dielectric function, please also cite:
 
+Jhen-Dong Lin, Ping-Yuan Lo, Guan-Hao Peng, Wei-Hua Li,
+Shiang-Yu Huang, Guang-Yin Chen, and Shun-Jen Cheng,
+"Essential role of momentum-forbidden dark excitons in the energy transfer responses of monolayer transition-metal dichalcogenides",
+npj 2D Mater. Appl. 7, 51 (2023).
+https://doi.org/10.1038/s41699-023-00414-z
+
 Wei-Hua Li, Jhen-Dong Lin, Ping-Yuan Lo, Guan-Hao Peng,
 Ching-Yu Hei, Shao-Yu Chen, and Shun-Jen Cheng, 
 "The Key Role of Non-Local Screening in the Environment-Insensitive Exciton Fine Structures of Transition-Metal Dichalcogenide Monolayers",
