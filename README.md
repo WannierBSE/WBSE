@@ -3,7 +3,7 @@
   <img src="pics/WBSE_light.svg#gh-light-mode-only" alt="WBSE Logo" width="400" height="auto">
   <img src="pics/WBSE_Dark.svg#gh-dark-mode-only" alt="WBSE Logo" width="400" height="auto">
 
-<em>WannierBSE-Python <strong>v1.1.1</strong></em>
+<em>WannierBSE <strong>v1.1.1</strong> — A Multiscale Exciton Simulation Package</em>
 
 [Home](../README.md)
 
